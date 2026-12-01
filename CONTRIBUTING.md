@@ -112,7 +112,9 @@ These rules apply to all Rust repositories.
   ```
 
 - Use published versions (crates.io or a git tag) for dependencies between nomux repositories. You can use `[patch]` with local directories during development. Do not commit a `[patch]` section. CI does not run with `[patch]`.
-- Each repository has `README.md`, `LICENSE-MIT`, `LICENSE-APACHE`, `CHANGELOG.md` and a link to the security policy.
+- Each repository has `README.md`, the licence files and a link to the security policy. The licence files are `LICENSE-MIT` and `LICENSE-APACHE`; the `docs` repository has `LICENSE` (CC BY 4.0) for its text.
+- Each repository with releases has a `CHANGELOG.md` ([RELEASING.md](RELEASING.md#changelog)). The `extensions` repository has one in the directory of each extension. The `docs`, `homebrew-tap` and `.github` repositories have no releases of their own and no changelog.
+- The code of conduct, this guide, the security policy, the support page and the issue and pull request templates are in the `.github` repository. GitHub uses them for each repository of the organization.
 - The shared CI steps come from the reusable workflows in the [`.github`](https://github.com/nomux-sh/.github) repository.
 
 ## Licenses and third-party code
